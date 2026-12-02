@@ -8,7 +8,7 @@ CREATE TABLE direccion (
     departamento VARCHAR(50) NOT NULL,
     pais VARCHAR(50) NOT NULL
 );
-
+ 
 CREATE TABLE cliente (
     cliente_id INT NOT NULL PRIMARY KEY,
     nombre VARCHAR(100) NOT NULL,
